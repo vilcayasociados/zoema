@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoema | Catálogo Inmobiliario</title>
+    
+    <link rel="icon" href="images/added/logozoema.jpg" type="image/jpeg">
+    
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+<!-- SECCIÓN ENCABEZADO DE LA PÁGINA -->
+    <header class="main-header">
+        <div class="header-container">
+            
+            <!-- Contenedor de Identidad: Agrupa Logo y Nombre -->
+            <div class="brand-container">
+                <img src="images/added/logozoema.jpg" alt="Logotipo Zoema" class="header-logo">
+                <h1 class="logo">Zoema</h1>
+            </div>
+
+            <!-- Navegación: El orden aquí debe coincidir con el orden físico del HTML -->
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#propiedades">Propiedades</a></li>
+                    <li><a href="#remates">Remates</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CUERPO PRINCIPAL DE LA PÁGINA (Envuelve todo el contenido comercial) -->
+    <main class="content-area">
+
+        <section id="inicio" class="presentation-section">
+            <div class="presentation-container">
+                
+                <div class="hero-block">
+                    <h2>Construyendo Tu Futuro Inmobiliario con Seguridad</h2>
+                    <p class="hero-subtitle">En Zoema transformamos tus metas de inversión en realidades tangibles, respaldadas por experiencia y transparencia legal.</p>
+                </div>
+
+                <hr class="minimal-divider">
+
+                <div class="corporate-info-grid">
+                    
+                    <div class="info-block">
+                        <h3>Quiénes Somos</h3>
+                        <p>Somos una empresa dedicada a la consultoría, gestión y desarrollo inmobiliario. Nos especializamos en conectar a nuestros clientes con las mejores oportunidades del mercado, garantizando un acompañamiento integral y asesoría experta en cada paso del proceso de adquisición o inversión.</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Nuestra Misión</h3>
+                        <p>Brindar soluciones inmobiliarias seguras, eficientes y transparentes que protejan y maximicen el capital de nuestros clientes. Nos comprometemos a simplificar los procesos complejos del mercado y de los remates judiciales, actuando siempre con integridad, profesionalismo y un profundo conocimiento legal.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- 1. SECCIÓN DE PROPIEDADES (Aparece segunda) -->
+        <section class="properties-section" id="propiedades">
+            <h2>Nuestros Proyectos</h2>
+            <p class="section-subtitle">Explora nuestras opciones disponibles</p>
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="venta">En Venta</button>
+                <button class="filter-btn" data-filter="alquiler">En Alquiler</button>
+                <button class="filter-btn" data-filter="casa">Casas</button>
+                <button class="filter-btn" data-filter="terreno">Terrenos</button>
+            </div>
+            <div class="properties-grid">
+                
+                <!-- TARJETA 1: TEMPLATE ACTIVO -->
+                <article class="property-card" data-operacion="venta" data-inmueble="casa" data-distrito="jlbr">
+                    <div class="card-image-box">
+                        <img src="images/propiedad1/propiedad.jpg" alt="Propiedad en Simón Bolívar, José Luis Bustamante y Rivero" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">Casa en Venta</span>
+                        
+                        <h3 class="card-title">AA.HH Simón Bolívar</h3>
+                        
+                        <p class="card-location">
+                            <a href="https://maps.app.goo.gl/dPqpRbZPuyi7hhRx6" target="_blank" title="Ver ubicación en Google Maps">
+                                📍 AA.HH. Simón Bolívar Mz 57 Lote 6 Zona A, JLBR.
+                            </a>
+                        </p>
+                        
+                        <div class="card-footer-info">
+                            <span class="card-price">$110,000</span>
+                            
+                            <div class="card-actions">
+                                <button type="button" 
+                                        class="card-btn btn-secondary open-modal-btn" 
+                                        data-title="AA.HH Simón Bolívar"
+                                        data-price="$110,000"
+                                        data-area="161.00 m²"
+                                        data-construction="Casa de 3 niveles + Sótano funcional"
+                                        data-dimensions="Frente de 7.85 ml (se ensancha al fondo a 9.67 ml)"
+                                        data-plus="Patio posterior con tierra de cultivo y excelente iluminación"
+                                        data-security="A una cuadra de la Comisaría de Simón Bolívar"
+                                        data-legal="Documentos en regla, sin cargas ni gravámenes"
+                                        data-location-info="A pasos de la Av. Caracas, Tiendas Mass y Mercado 3 de Octubre"
+                                        data-video="https://vt.tiktok.com/ZSxQK6Kfy/">
+                                    Detalles
+                                </button>
+                                <a href="#" class="card-btn whatsapp-auto-btn">Consultar</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="property-card" data-operacion="venta" data-inmueble="terreno" data-distrito="miraflores">
+                    <div class="card-image-box">
+                        <img src="images/propiedad2/propiedad.jpg" alt="Terreno Comercial en Miraflores" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">Terreno en Venta</span>
+                        
+                        <h3 class="card-title">P.J. Unión Edificadores Misti</h3>
+                        
+                        <p class="card-location">
+                            <a href="https://maps.app.goo.gl/7ZhNF7fjeeXYaLUR7" target="_blank" title="Ver ubicación en Google Maps">
+                                📍 P.J. Unión Edificadores Misti Mz. A Lote 7 Zona B, Miraflores.
+                            </a>
+                        </p>
+                        
+                        <div class="card-footer-info">
+                            <span class="card-price">$350,000</span>
+                            
+                            <div class="card-actions">
+                                <button type="button" 
+                                        class="card-btn btn-secondary open-modal-btn" 
+                                        data-title="P.J. Unión Edificadores Misti"
+                                        data-price="$350,000"
+                                        data-area="354.47 m²"
+                                        data-construction="Terreno Urbano Variable"
+                                        data-dimensions="Fte: 7.85ml | Fdo: 9.67ml (Geometría irregular)"
+                                        data-security="Entorno Comercial Activo con alta visibilidad y flujo"
+                                        data-plus="Potencial: Multifamiliar, Locales Comerciales o Subdivisión"
+                                        data-legal="Documentos en regla, sin cargas ni gravámenes"
+                                        data-location-info="Misti Mz A Lote 7. A 4 cdras de Chapi Chico, Calle Alto de la Alianza con Av. Tarapacá"
+                                        data-video="">
+                                    Detalles
+                                </button>
+                                <a href="#" class="card-btn whatsapp-auto-btn">Consultar</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="property-card" data-operacion="venta" data-inmueble="casa" data-distrito="miraflores">
+                    <div class="card-image-box">
+                        <img src="images/propiedad3/propiedad.jpg" alt="Casa de 2 Pisos en Av. San Martín" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">Casa en Venta</span>
+                        
+                        <h3 class="card-title">Pueblo Joven El Porvenir</h3>
+                        
+                        <p class="card-location">
+                            <a href="https://maps.app.goo.gl/FJpnVCszeRbcxjg9A" target="_blank" title="Ver ubicación en Google Maps">
+                               📍 Pueblo Joven El Porvenir, Mz. 30 Lote 2, Zona A, Miraflores.
+                            </a>
+                        </p>
+                        
+                        <div class="card-footer-info">
+                            <span class="card-price">$174,000</span>
+                            
+                            <div class="card-actions">
+                                <button type="button" 
+                                        class="card-btn btn-secondary open-modal-btn" 
+                                        data-title="Pueblo Joven El Porvenir"
+                                        data-price="$174,000"
+                                        data-area="93.63 m²"
+                                        data-construction="210.06 m² (Edificación de 2 pisos) Ideal para negocio o vivienda multifamiliar (5 habitaciones, 2 cocinas, sala-comedor, 2 baños, lavandería)"
+                                        data-dimensions="Fte: 5.52ml | Fdo: 6.65ml | Der: 16.56ml"
+                                        data-security="Zona altamente comercial, esquina expuesta con flujo continuo"
+                                        data-plus="Ubicación estratégica en plena Av. San Martín con conectividad directa a Selva Alegre y rodeado de 3 áreas recreativas."
+                                        data-legal="Documentos en regla y listos para transferencia inmediata en Sunarp"
+                                        data-location-info="Mera Av. San Martín, zona de máximo transporte y alto tránsito peatonal, Miraflores"
+                                        data-video="">
+                                    Detalles
+                                </button>
+                                <a href="#" class="card-btn whatsapp-auto-btn">Consultar</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-operacion="venta" data-inmueble="terreno" data-distrito="uchumayo">
+                    <div class="card-image-box">
+                        <img src="images/propiedad4/propiedad.jpg" alt="Terreno en Nueva Leticia" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">Terreno en Venta</span>
+
+                        <h3 class="card-title">A.H Nueva Leticia</h3>
+
+                        <p class="card-location">
+                            <a href="https://maps.app.goo.gl/MY9ETd3B1pn5ED5W9" target="_blank" title="Ver ubicación en Google Maps">
+                               📍 A.H. Nueva Leticia, Mz. D Lote 4, Uchumayo.
+                            </a>
+                        </p>
+
+                        <div class="card-footer-info">
+                            <span class="card-price">$43,000</span>
+
+                            <div class="card-actions">
+                                <button type="button" 
+                                        class="card-btn btn-secondary open-modal-btn" 
+                                        data-title="Terreno en Nueva Leticia"
+                                        data-price="$43,000 (Como está) | $59,000 (Nivelado y limpio)"
+                                        data-area="341.00 m²"
+                                        data-construction="Construcción antigua a valor de terreno (cuenta con espacio para huerto/jardín)"
+                                        data-dimensions="Fte: 9.60ml | Fdo: 16.75ml | Der: 16.60ml + 2.33ml + 11.22ml (Irregular) | Izq: 24.80ml"
+                                        data-security="Entorno residencial consolidado, acceso seguro directo para moto, bici o carga hasta la puerta"
+                                        data-plus="Servicios de agua y luz ya instalados. Ubicación estratégica a solo 5 minutos del paradero de bus. Excelente oportunidad de inversión con opción de pago financiado en 2 partes (Cuota inicial + Contra entrega)"
+                                        data-legal="100% Saneado, documentos en regla listos para transferencia inmediata en Sunarp"
+                                        data-location-info="AA.HH. Nueva Leticia Mz D Lote 4, Uchumayo."
+                                        data-video="">
+                                    Detalles
+                                </button>
+
+                                <a href="#" class="card-btn whatsapp-auto-btn">Consultar</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VITRINA DE CAPTACIÓN PROACTIVA -->
+                <article class="property-card conversion-card">
+                    <div class="card-image-box">
+                        <img src="images/added/proximamente.jpg" alt="Anuncia tu propiedad en Zoema" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge badge-captacion">¡Anuncia Aquí!</span>
+                        
+                        <h3 class="card-title">¿Deseas vender o alquilar tu propiedad?</h3>
+                        
+                        <p class="card-location">
+                            <span>📍 Respaldo legal y promoción de nivel premium en todo Arequipa.</span>
+                        </p>
+                        
+                        <div class="card-footer-info">
+                            <span class="card-price price-call">Tu Aliado Seguro</span>
+                            
+                            <div class="card-actions">
+                                <button type="button" 
+                                        class="card-btn btn-secondary open-modal-btn" 
+                                        data-title="Beneficios Zoema"
+                                        data-price="Asesoría Integral Inmobiliaria"
+                                        data-area="Corretaje profesional y oportuno para tu tranquilidad."
+                                        data-construction="Promoción de alto impacto con videos y sesiones de fotos profesionales."
+                                        data-dimensions="Campañas segmentadas y recorridos dinámicos en Facebook, Instagram y TikTok."
+                                        data-plus="Redacción experta de minutas y contratos de compraventa directos."
+                                        data-legal="Respaldo absoluto del Estudio Jurídico Vilca & Asociados para saneamiento de papeles."
+                                        data-security="Filtros estrictos de seguridad para compradores e inquilinos calificados."
+                                        data-location-info="Oficina central en Av. La Paz 409-A, 3er Piso, Cercado."
+                                        data-video=""> 
+                                    Ver Beneficios
+                                </button>
+                                
+                                <a href="https://wa.me/51976299889?text=Hola%20Zoema,%20vi%20el%20espacio%20disponible%20en%20su%20cat%C3%A1logo%20web%20y%20deseo%20recibir%20informaci%C3%B3n%20para%20vender/alquilar%20mi%20propiedad%20de%20forma%20segura." 
+                                   target="_blank" 
+                                   class="card-btn">
+                                    Registrar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+        <!-- 2. SECCIÓN DE REMATES JUDICIALES (Aparece primero como en el menú) -->
+        <section id="remates" class="remates-section">
+            <div class="remates-container">
+                <div class="remates-content">
+                    <span class="remates-badge">Oportunidad de Inversión</span>
+                    <h2>¡Tu Próxima Propiedad a un Precio Increíble!</h2>
+                    <p class="remates-lead">El mercado de Remates Judiciales, sin riesgos y a tu favor.</p>
+                    
+                    <p>¿Sabías que puedes adquirir inmuebles con descuentos de hasta el 40% o 50% de su valor comercial? Muchas personas dejan pasar estas oportunidades por temor al papeleo, trámites legales o por simple desconocimiento. No dejes que el miedo te deje fuera del juego.</p>
+                    <p><strong>En Zoema, hacemos que lo complejo sea simple y seguro para ti.</strong></p>
+                    
+                    <h3>¿Por qué asegurar tu inversión con nosotros?</h3>
+                    <ul class="remates-benefits">
+                        <li><strong>Más de 10 años de experiencia:</strong> Dominamos las leyes inmobiliarias peruanas y el sistema de remates. Sabemos exactamente qué revisar en Sunarp y cómo blindar tu inversión.</li>
+                        <li><strong>Cero complicaciones:</strong> Olvídate del estrés legal. Nosotros nos encargamos del estudio de títulos, la estrategia de puja y el saneamiento posterior.</li>
+                        <li><strong>Propiedades a precio de remate:</strong> Consigue ese depa, casa o terreno que siempre quisiste, pero invirtiendo solo una fracción de su valor real.</li>
+                    </ul>
+                    
+                    <p class="remates-legal-text">El marco legal actual juega a tu favor si sabes cómo utilizarlo. Deja que nuestro equipo de expertos valide la oportunidad por ti.</p>
+                    
+                    <div class="remates-cta-box">
+                        <h4>¿Listo para dar el paso?</h4>
+                        <p>No arriesgues tu capital intentándolo solo. Agenda una asesoría hoy mismo y descubre cómo adquirir tu próxima propiedad de forma 100% segura.</p>
+                        
+                        <div class="remates-sedes-grid">
+                        
+                        <div class="sede-block">
+                            <h5>Sede Arequipa</h5>
+                            <div class="remates-actions">
+                                <a href="https://wa.me/51976299889?text=Hola,%20quiero%20asesoría%20en%20remates%20Arequipa" 
+                                   target="_blank" 
+                                   class="card-btn">
+                                   Agendar Asesoría
+                                </a>
+                                <a href="https://docs.google.com/uc?export=download&id=1vs69O5bIfff8Yn9z0cqNTa6oyBvhh95T" 
+                                   target="_blank" 
+                                   class="card-btn btn-secondary">
+                                   Catálogo PDF
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="sede-block">
+                            <h5>Sede Cusco</h5>
+                            <div class="remates-actions">
+                                <a href="https://wa.me/51976299889?text=Hola,%20quiero%20asesoría%20en%20remates%20Cusco" 
+                                   target="_blank" 
+                                   class="card-btn">
+                                   Agendar Asesoría
+                                </a>
+                                <a href="https://docs.google.com/uc?export=download&id=1VRuxgRqoTA3S4LDvVYY3nnlqtyxVygpN" 
+                                   target="_blank" 
+                                   class="card-btn btn-secondary">
+                                   Catálogo PDF
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="sede-block">
+                            <h5>Sede Lima</h5>
+                            <div class="remates-actions">
+                                <a href="https://wa.me/51976299889?text=Hola,%20quiero%20asesoría%20en%20remates%20Lima" 
+                                   target="_blank" 
+                                   class="card-btn">
+                                   Agendar Asesoría
+                                </a>
+                                <a href="https://docs.google.com/uc?export=download&id=1cHx6--GOt9BPBgyDi292zDMnFPMvhAEe" 
+                                   target="_blank" 
+                                   class="card-btn btn-secondary">
+                                   Catálogo PDF
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+<footer class="main-footer" id="contacto">
+        <div class="footer-container">
+            
+            <div class="footer-block brand-info">
+                <h3>Zoema</h3>
+                <p>Soluciones inmobiliarias con transparencia y profesionalismo.</p>
+                <p class="footer-law-firm">Respaldado por Estudio Jurídico Vilca & Asociados.</p>
+            </div>
+
+            <div class="footer-block contact-social">
+                <h4>Síguenos</h4>
+                <p class="footer-link-line">
+                    <img src="images/icons/facebook.svg" alt="Facebook" class="footer-icon">
+                    <a href="https://web.facebook.com/profile.php?id=61590359361674" target="_blank">Facebook Corporativo</a>
+                </p>
+                <p class="footer-link-line">
+                    <img src="images/icons/tiktok.svg" alt="TikTok" class="footer-icon">
+                    <a href="https://www.tiktok.com/@zoema371?is_from_webapp=1&sender_device=pc" target="_blank">TikTok Recorridos</a>
+                </p>
+            </div>
+
+            <div class="footer-block contact-phones">
+                <h4>Llámanos</h4>
+                <p class="footer-link-line">
+                    <img src="images/icons/whatsapp.svg" alt="WhatsApp" class="footer-icon">
+                    <a href="https://wa.me/51976299889" target="_blank">+51 976 299 889</a>
+                </p>
+                <p class="footer-link-line">
+                    <img src="images/icons/telephone-inbound-fill.svg" alt="Teléfono" class="footer-icon">
+                    <a href="tel:+51976299889">+51 976 299 889</a>
+                </p>
+            </div>
+
+            <div class="footer-block contact-location">
+                <h4>Visítanos</h4>
+                <p class="footer-link-line align-start">
+                    <img src="images/icons/geo-fill.svg" alt="Ubicación" class="footer-icon mt-3">
+                    <a href="https://maps.app.goo.gl/RHgbfZdDfSay68CD6" target="_blank">Av. La Paz 409-A, 3er Piso<br>Cercado, Arequipa</a>
+                </p>
+                <p class="footer-link-line footer-hours">
+                    <img src="images/icons/calendar-check-fill.svg" alt="Horario" class="footer-icon">
+                    <span><strong>Atención:</strong> Lun a Vie 9 AM - 6 PM</span>
+                </p>
+            </div> 
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Zoema. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+<div id="modal-detalles" class="property-modal" aria-hidden="true">
+        <div class="modal-container">
+            <button type="button" class="close-modal-btn" id="closeModalBtn" aria-label="Cerrar detalles">&times;</button>
+            
+            <div class="modal-body">
+                <h3 id="modal-title" class="modal-property-title">Título de Propiedad</h3>
+                <p id="modal-price" class="modal-property-price">S/ 0.00</p>
+                
+                <div class="modal-specs-grid">
+                    <div class="spec-item modal-label-area"><strong>📐 Área de Terreno:</strong> <span id="modalArea">-</span></div>
+                    <div class="spec-item modal-label-const"><strong>🏗️ Construcción:</strong> <span id="modalConstruction">-</span></div>
+                    <div class="spec-item modal-label-dim"><strong>📏 Medidas:</strong> <span id="modalDimensions">-</span></div>
+                    <div class="spec-item modal-label-sec"><strong>🛡️ Seguridad:</strong> <span id="modalSecurity">-</span></div>
+                    <div class="spec-item modal-label-plus"><strong>🌿 Plus Único:</strong> <span id="modalPlus">-</span></div>
+                    <div class="spec-item modal-label-legal"><strong>⚖️ Situación Legal:</strong> <span id="modalLegal">-</span></div>
+                </div>
+
+                <div class="modal-environment-box modal-label-loc">
+                    <h4>📍 Conectividad y Entorno:</h4>
+                    <p id="modalLocationInfo">-</p>
+                </div>
+
+                <div class="modal-action-container"></div>
+                
+                <a href="#" target="_blank" id="modal-video-btn" class="card-btn modal-video-btn">
+                    🎬 Ver Recorrido en Video
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
